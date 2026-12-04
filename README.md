@@ -229,7 +229,25 @@ This project is licensed under the BSD 3-Clause License. See [LICENSE](LICENSE).
 
 ## Citation
 
+If you use this software, please cite the paper:
+
+> Rose, P. W., Good, B. M., Saravia-Butler, A. M., Nelson, C. A., Balhoff, J. P.,
+> Kebede, Y., Whetzel, P. L., Bizon, C., Su, A. I., & Baranzini, S. E. (2026).
+> *mcp-proto-okn: Natural-language access to open scientific knowledge graphs
+> through the Model Context Protocol*. *Bioinformatics Advances*, vbag365.
+> <https://doi.org/10.1093/bioadv/vbag365>
+
 ```bibtex
+@article{rose2026mcpprotookn,
+  title   = {mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol},
+  author  = {Rose, Peter W. and Good, Benjamin M. and Saravia-Butler, Amanda M. and Nelson, Charlotte A. and Balhoff, James P. and Kebede, Yaphet and Whetzel, Patricia L. and Bizon, Christopher and Su, Andrew I. and Baranzini, Sergio E.},
+  journal = {Bioinformatics Advances},
+  year    = {2026},
+  pages   = {vbag365},
+  doi     = {10.1093/bioadv/vbag365},
+  url     = {https://doi.org/10.1093/bioadv/vbag365}
+}
+
 @software{rose2025mcp-proto-okn,
   title={MCP Server Proto-OKN},
   author={Rose, P.W. and Good, B.M. and Nelson, C.A. and Saravia-Butler, A.M. and Shi, Y. and Su, A.I. and Baranzini, S.E.},
