@@ -1,7 +1,7 @@
 [project]
 name = "mcp-proto-okn"
 version = "0.6.1"
-description = "MCP server for querying FRINK SPARKQL endpoints, a project by the NSF Prototype Open Knowledge Network (Proto-OKN) program."
+description = "MCP server for querying FRINK SPARQL endpoints, a project by the NSF Prototype Open Knowledge Network (Proto-OKN) program. An improved and extended version is available at https://github.com/sbl-sdsc/mcp-okn."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "BSD-3-Clause" }
@@ -32,6 +32,7 @@ cli = ["typer>=0.12", "mcp[cli]"]
 Homepage = "https://github.com/sbl-sdsc/mcp-proto-okn"
 Repository = "https://github.com/sbl-sdsc/mcp-proto-okn"
 Issues = "https://github.com/sbl-sdsc/mcp-proto-okn/issues"
+"Improved version (mcp-okn)" = "https://github.com/sbl-sdsc/mcp-okn"
 
 [project.scripts]
 mcp-proto-okn = "mcp_proto_okn.server:main"
